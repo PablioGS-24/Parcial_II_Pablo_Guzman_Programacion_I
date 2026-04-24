@@ -1,0 +1,5 @@
+David,Teclado,2,150,300,6,294,Efectivo
+Ana,Mouse,1,85,85,0,85,Tarjeta
+Pablo Guzman,Tarjeta Grafica,1,7000,7000,350,6650,Transferencia
+Pablo Leal,PlayStation,1,5400,5400,378,5022,Efectivo
+Michelle Saavedra,Secadora de Pelo,3,500,1500,75,1425,Tarjeta
